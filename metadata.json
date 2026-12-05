@@ -1,0 +1,6 @@
+{
+  "name": "قانون مور وطاقة الخوادم",
+  "description": "المشروع الأول: قانون مور وطاقة الخوادم — بين كفاءة المعالجات والطلب المتزايد على الحوسبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
